@@ -84,4 +84,17 @@ The above is the example of how the Data Integrity is provided by the hashing bu
 
 ![image](https://user-images.githubusercontent.com/69865283/188298354-76d2b3c3-0db7-4439-908f-101eec2b44dd.png)
 
+#### Message Authentication Code - MAC
+
+![image](https://user-images.githubusercontent.com/69865283/188298483-11f599ad-ecbf-4665-b8f4-b3347776f484.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188298519-34d846e3-7ddc-41bc-a826-9da2a41ba9f9.png)
+
+##### HMAC
+
+![image](https://user-images.githubusercontent.com/69865283/188298534-5f64ad08-a055-48a9-9b26-a508a7b4d21a.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188298557-f00402b1-11ec-4acd-8693-5915d0fe0a2a.png)
+
+
 
