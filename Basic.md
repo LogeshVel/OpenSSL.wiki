@@ -4,8 +4,37 @@
 
 ![image](https://user-images.githubusercontent.com/69865283/188293310-61b70d92-4685-46cf-9677-37ca5e57b411.png)
 
-### SSL/TLS can also protect other data transfer.
+**SSL/TLS can also protect other data transfer.**
 
 * SSL VPN 
 
 ![image](https://user-images.githubusercontent.com/69865283/188293424-30fd8288-824c-4853-b1f8-fb9c5aaabba0.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/188293538-7e4e7c66-3643-4a74-ac6d-3e84c6377228.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188293575-7cd2508a-47e0-48c3-a4a3-83b1ff78e843.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188293583-a436ee97-5271-4e86-a0bd-071b3240f665.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/188293603-60837261-69ba-4d3c-8d5e-960469e0f941.png)
+
+
+### Anti-Replay
+
+Since the Man in the Middle, is not able to **read** and **modify** the HTTPS data. But he could duplicate(copy) the packet and sent to the wire again. By doing so, if the duplicated packet is the Bank transaction then it may be repeated multiple times. To avoid that **Anti-Replay** is used.
+
+* Anti-Replay provides with the builtin Sequence number. So that when the receiver notices the duplicate Seq number it will just ignores that.
+
+* The Sequence number is also encrypted and hashed.
+
+![image](https://user-images.githubusercontent.com/69865283/188293977-395b5918-0b84-4e1c-b64d-d2fd73c73347.png)
+
+
+
+
+
+
+
+
