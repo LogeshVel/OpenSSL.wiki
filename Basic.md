@@ -76,3 +76,12 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 
 ![image](https://user-images.githubusercontent.com/69865283/188298144-ac546560-08bd-47dd-b3fb-12930c731c16.png)
 
+### Data Integrity
+
+![image](https://user-images.githubusercontent.com/69865283/188298229-fe62fbd9-9f92-44c0-ae11-b3748e73dac9.png)
+
+The above is the example of how the Data Integrity is provided by the hashing but there is an issue with the above implementation.
+
+![image](https://user-images.githubusercontent.com/69865283/188298354-76d2b3c3-0db7-4439-908f-101eec2b44dd.png)
+
+
