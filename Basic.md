@@ -65,3 +65,14 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 ![image](https://user-images.githubusercontent.com/69865283/188294790-8cde04a4-b49e-4d74-8453-71d92227ca91.png)
 
 [Hashing in Ubuntu](https://github.com/LogeshVel/Bash-ShellScripting/wiki/Advanced#hashing)
+
+#### Collisions
+
+![image](https://user-images.githubusercontent.com/69865283/188297965-2ce52268-f6f6-4365-bd00-0e39a3b400f4.png)
+
+**Below is the example demonstrates with the help of imaginary hashing algorithm**
+
+![image](https://user-images.githubusercontent.com/69865283/188298016-3b1e5d8b-ce1b-4541-baa2-cd7d72a72984.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188298144-ac546560-08bd-47dd-b3fb-12930c731c16.png)
+
