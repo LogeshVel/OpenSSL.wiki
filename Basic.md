@@ -134,4 +134,11 @@ To avoid this, we could use different encryption method for different receivers 
 
 ![image](https://user-images.githubusercontent.com/69865283/188301378-9e4fe635-a9be-402e-a22f-b23cfa7a732c.png)
 
+In Asymmetric, vice versa is possible. Key one can encrypt or decrypt. 
+
+One key can encrypt, the other key will decrypt. 
+
+But the encryption and decryption doesnot happens with the same key.
+
+![image](https://user-images.githubusercontent.com/69865283/188301499-a5b2ecce-1e3b-4630-ae92-236e6d944b38.png)
 
