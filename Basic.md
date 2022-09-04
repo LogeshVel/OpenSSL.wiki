@@ -161,6 +161,30 @@ But the encryption and decryption doesnot happens with the same key.
 
 ![image](https://user-images.githubusercontent.com/69865283/188303057-21f0cc92-1707-453f-9c89-cce4155c44d5.png)
 
+![image](https://user-images.githubusercontent.com/69865283/188303196-d034403a-83f4-4165-a167-3fde93a805c7.png)
+
+That is hybrid encryption.
+
+
+***
+#### Hybrid encryption
+
+**Concept of using both Asymmetric and Symmetric encryption**
+
+![image](https://user-images.githubusercontent.com/69865283/188303352-0812eb7c-c523-473a-b6ff-1ef8faa80dc7.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/188303308-f95744cc-d9ef-4295-8d06-a7554d159ca3.png)
+
+#### Signature
+
+![image](https://user-images.githubusercontent.com/69865283/188303589-fd06a38b-1724-4252-afcd-df41a1b998a2.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188303634-162d6d72-5093-490c-9c6d-f01b09f84707.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188303685-5a653127-bbf9-4692-9c2a-120302a56095.png)
+
+
 
 ***
 
