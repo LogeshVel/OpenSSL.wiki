@@ -21,6 +21,8 @@
 ![image](https://user-images.githubusercontent.com/69865283/188293603-60837261-69ba-4d3c-8d5e-960469e0f941.png)
 
 
+***
+
 ### Anti-Replay
 
 Since the Man in the Middle, is not able to **read** and **modify** the HTTPS data. But he could duplicate(copy) the packet and sent to the wire again. By doing so, if the duplicated packet is the Bank transaction then it may be repeated multiple times. To avoid that **Anti-Replay** is used.
@@ -31,12 +33,16 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 
 ![image](https://user-images.githubusercontent.com/69865283/188293977-395b5918-0b84-4e1c-b64d-d2fd73c73347.png)
 
+***
+
 ### Non-Repudiation
 
 **Non-repudiation** is the assurance that someone cannot deny the validity of something. Non-repudiation is a legal concept that is widely used in information security and refers to a service, **which provides proof of the origin of data and the integrity of the data**. In other words, non-repudiation makes it **very difficult to successfully deny who/where a message came from as well as the authenticity and integrity of that message**.
 
 ![image](https://user-images.githubusercontent.com/69865283/188294039-31baecb9-82bb-4bce-ab14-b952ce411d4f.png)
 
+
+***
 
 ### Key Players
 
@@ -53,6 +59,8 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 
 
 ![image](https://user-images.githubusercontent.com/69865283/188294527-f48cf77c-d4ba-4413-837e-2e878df7e246.png)
+
+***
 
 ### Hashing
 
@@ -75,6 +83,8 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 ![image](https://user-images.githubusercontent.com/69865283/188298016-3b1e5d8b-ce1b-4541-baa2-cd7d72a72984.png)
 
 ![image](https://user-images.githubusercontent.com/69865283/188298144-ac546560-08bd-47dd-b3fb-12930c731c16.png)
+
+***
 
 ### Data Integrity
 
@@ -103,6 +113,8 @@ The above is the example of how the Data Integrity is provided by the hashing bu
 
 
 ![image](https://user-images.githubusercontent.com/69865283/188298557-f00402b1-11ec-4acd-8693-5915d0fe0a2a.png)
+
+***
 
 
 ### Encryption
@@ -141,6 +153,18 @@ One key can encrypt, the other key will decrypt.
 But the encryption and decryption doesnot happens with the same key.
 
 ![image](https://user-images.githubusercontent.com/69865283/188301499-a5b2ecce-1e3b-4630-ae92-236e6d944b38.png)
+
+**Public and Private key**
+![image](https://user-images.githubusercontent.com/69865283/188302341-c1110d87-e796-47bd-9e00-7794e56a18cf.png)
+
+* Another usecase of the Public and Private key.
+
+![image](https://user-images.githubusercontent.com/69865283/188303057-21f0cc92-1707-453f-9c89-cce4155c44d5.png)
+
+
+***
+
+
 
 ![image](https://user-images.githubusercontent.com/69865283/188301678-4f5c75f4-0117-4895-8208-27bdd1e82032.png)
 
