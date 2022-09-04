@@ -97,6 +97,9 @@ The above is the example of how the Data Integrity is provided by the hashing bu
 
 **In HMAC, hash is created by combining the message and the secret key (only the sender and the receiver knows that key) and sending messgae along with the hash. Now the Receiver, receives the message and combines it with the key and produces the Hash and evaluates with the received hash. If same then the message is authenticated(since only the sender and reciever has that key) and data integrity(data is not modified). If the Man in the Middle, tries to remove the msg and hash, and replaces that with his own malicious msg with the legit hash of that malicious msg, the receiver will receive the msg and tries to calculate the hash with the msg and key. Obivously the hash result will be different from the received hash, since the key is added to that msg while calculating the hash.**
 
+![image](https://user-images.githubusercontent.com/69865283/188300134-99e9973e-5bc8-42d8-a655-3dc985b01f94.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188300326-ddd6fb16-10a6-4197-a79c-be477a196c27.png)
 
 
 ![image](https://user-images.githubusercontent.com/69865283/188298557-f00402b1-11ec-4acd-8693-5915d0fe0a2a.png)
