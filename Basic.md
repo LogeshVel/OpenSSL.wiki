@@ -38,7 +38,21 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 ![image](https://user-images.githubusercontent.com/69865283/188294039-31baecb9-82bb-4bce-ab14-b952ce411d4f.png)
 
 
+### Key Players
 
+![image](https://user-images.githubusercontent.com/69865283/188294629-1146fd61-f2d2-4326-bae5-94cc1f8534ee.png)
+
+
+* Server will always be authenticated by its certificate.
+
+* But the Client is rarely authenticated with its Certificate, but is authenticated by the username, password authentication.
+
+**When the Client and the Server both authenticated with the Certificate then its called Mutual SSL Authentication**
+
+![image](https://user-images.githubusercontent.com/69865283/188294215-ee10a96c-28be-4fbf-9089-d5fa2dc0884a.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/188294527-f48cf77c-d4ba-4413-837e-2e878df7e246.png)
 
 
 
