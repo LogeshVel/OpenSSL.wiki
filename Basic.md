@@ -105,4 +105,7 @@ The above is the example of how the Data Integrity is provided by the hashing bu
 ![image](https://user-images.githubusercontent.com/69865283/188298557-f00402b1-11ec-4acd-8693-5915d0fe0a2a.png)
 
 
+### Encryption
+
+![image](https://user-images.githubusercontent.com/69865283/188300709-50c8f3e4-e368-47c6-a544-473b133b5dfe.png)
 
