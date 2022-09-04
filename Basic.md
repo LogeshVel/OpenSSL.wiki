@@ -109,7 +109,16 @@ The above is the example of how the Data Integrity is provided by the hashing bu
 
 ![image](https://user-images.githubusercontent.com/69865283/188300709-50c8f3e4-e368-47c6-a544-473b133b5dfe.png)
 
+**If the sender, uses the Simple encryption and tries to send the same msg to all others, then the receiver can intercept others msgs sent from the same sender, since the sender uses same encryption to all**
 
+
+![image](https://user-images.githubusercontent.com/69865283/188300923-abc995b8-fb0d-43f6-9fd6-3368544097ad.png)
+
+To avoid this, we could use different encryption method for different receivers so that the one receiver not able to read the other receivers msg from the same sender.
+
+![image](https://user-images.githubusercontent.com/69865283/188301004-d8f021a2-c3fc-42e0-a101-2adc581b7823.png)
+
+**But, this solution doesn't scale and not secure**
 
 ![image](https://user-images.githubusercontent.com/69865283/188300819-587766ea-7dd8-42fc-98c2-b6338d1367e7.png)
 
