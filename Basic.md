@@ -122,3 +122,16 @@ To avoid this, we could use different encryption method for different receivers 
 
 ![image](https://user-images.githubusercontent.com/69865283/188300819-587766ea-7dd8-42fc-98c2-b6338d1367e7.png)
 
+![image](https://user-images.githubusercontent.com/69865283/188301123-5a5a6f48-3615-4136-8994-7c817a254cbb.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188301201-85ca792e-bf32-40d2-9e64-3f6965a0c2c7.png)
+
+#### Symmetric
+
+![image](https://user-images.githubusercontent.com/69865283/188301424-6a0c1fe8-d9d1-4e5c-83cf-3981b8980718.png)
+
+#### Asymmetric
+
+![image](https://user-images.githubusercontent.com/69865283/188301378-9e4fe635-a9be-402e-a22f-b23cfa7a732c.png)
+
+
