@@ -31,7 +31,11 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 
 ![image](https://user-images.githubusercontent.com/69865283/188293977-395b5918-0b84-4e1c-b64d-d2fd73c73347.png)
 
+### Non-Repudiation
 
+**Non-repudiation** is the assurance that someone cannot deny the validity of something. Non-repudiation is a legal concept that is widely used in information security and refers to a service, **which provides proof of the origin of data and the integrity of the data**. In other words, non-repudiation makes it **very difficult to successfully deny who/where a message came from as well as the authenticity and integrity of that message**.
+
+![image](https://user-images.githubusercontent.com/69865283/188294039-31baecb9-82bb-4bce-ab14-b952ce411d4f.png)
 
 
 
