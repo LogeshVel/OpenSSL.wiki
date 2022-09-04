@@ -54,5 +54,14 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 
 ![image](https://user-images.githubusercontent.com/69865283/188294527-f48cf77c-d4ba-4413-837e-2e878df7e246.png)
 
+### Hashing
 
+![image](https://user-images.githubusercontent.com/69865283/188294698-e3731723-22cc-4317-96e2-9529bff93a03.png)
 
+![image](https://user-images.githubusercontent.com/69865283/188294714-17dd98f1-0361-4498-8dc1-6615312bc8e9.png)
+
+***Note** The Hashing algorithm used in the above example is only for understanding purpose, also its not even an Hasing algorithm.
+
+![image](https://user-images.githubusercontent.com/69865283/188294790-8cde04a4-b49e-4d74-8453-71d92227ca91.png)
+
+[Hashing in Ubuntu](https://github.com/LogeshVel/Bash-ShellScripting/wiki/Advanced#hashing)
