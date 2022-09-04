@@ -82,17 +82,17 @@ Since the Man in the Middle, is not able to **read** and **modify** the HTTPS da
 
 The above is the example of how the Data Integrity is provided by the hashing but there is an issue with the above implementation.
 
-![image](https://user-images.githubusercontent.com/69865283/188298354-76d2b3c3-0db7-4439-908f-101eec2b44dd.png)
+![image](https://user-images.githubusercontent.com/69865283/188300369-c3234bf9-379b-418d-8e61-19fa2069da65.png)
 
 #### Message Authentication Code - MAC
 
-![image](https://user-images.githubusercontent.com/69865283/188298483-11f599ad-ecbf-4665-b8f4-b3347776f484.png)
+![image](https://user-images.githubusercontent.com/69865283/188300406-7be3a379-8611-4f35-b926-6afcc8983771.png)
 
-![image](https://user-images.githubusercontent.com/69865283/188298519-34d846e3-7ddc-41bc-a826-9da2a41ba9f9.png)
+![image](https://user-images.githubusercontent.com/69865283/188300422-053ac45b-99cd-4260-8f46-2e5ab711c1c4.png)
 
 ##### HMAC
 
-![image](https://user-images.githubusercontent.com/69865283/188298534-5f64ad08-a055-48a9-9b26-a508a7b4d21a.png)
+![image](https://user-images.githubusercontent.com/69865283/188300448-3daa005c-936b-4d7d-ad4e-7ae43c3d3e64.png)
 
 
 **In HMAC, hash is created by combining the message and the secret key (only the sender and the receiver knows that key) and sending messgae along with the hash. Now the Receiver, receives the message and combines it with the key and produces the Hash and evaluates with the received hash. If same then the message is authenticated(since only the sender and reciever has that key) and data integrity(data is not modified). If the Man in the Middle, tries to remove the msg and hash, and replaces that with his own malicious msg with the legit hash of that malicious msg, the receiver will receive the msg and tries to calculate the hash with the msg and key. Obivously the hash result will be different from the received hash, since the key is added to that msg while calculating the hash.**
