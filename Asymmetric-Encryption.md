@@ -14,3 +14,9 @@
 # DSA
 
 ![image](https://user-images.githubusercontent.com/69865283/188307135-9bea4a2b-dff3-4617-8687-fdb7526f89fa.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188307299-bef064a0-d1fa-4c19-a40e-7ced212fbb88.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188307367-f155970a-80a1-4ec5-8db4-9d62f1993b1a.png)
+
+
