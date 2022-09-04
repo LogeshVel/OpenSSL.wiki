@@ -100,6 +100,8 @@ The above is the example of how the Data Integrity is provided by the hashing bu
 
 ![image](https://user-images.githubusercontent.com/69865283/188300422-053ac45b-99cd-4260-8f46-2e5ab711c1c4.png)
 
+> **MAC is a concept, HMAC is the industry standard implementation of MAC.**
+
 ##### HMAC
 
 ![image](https://user-images.githubusercontent.com/69865283/188300448-3daa005c-936b-4d7d-ad4e-7ae43c3d3e64.png)
