@@ -36,6 +36,12 @@ If passing the certificate file to the command **openssl pkcs12 -in <filename> -
 
 # File format conversions
 
+For certificate conversions
+
 ![image](https://user-images.githubusercontent.com/69865283/188482917-0ebbbfe2-6026-4924-ba3f-241b5fe826f0.png)
+
+For key files conversion just use **pkey** inplace of x509
+
+
 
 
