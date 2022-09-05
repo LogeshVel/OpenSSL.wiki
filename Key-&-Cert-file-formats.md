@@ -5,9 +5,30 @@
 
 # PEM
 
-If passing the certificate file to the command **openssl x509 -in <filename>** doesn't produces an error then it is an PEM format certificate.
+If passing the certificate file to the command **openssl x509 -in <filename>** doesn't produces any error then it is an PEM format certificate.
 
-If passing the key file to the command **openssl pkey -in <filename>** doesn't produces an error then it is an PEM format key file.
+If passing the key file to the command **openssl pkey -in <filename>** doesn't produces any error then it is an PEM format key file.
+
+# DER
+
+If passing the certificate file to the command **openssl x509 -in <filename> -inform DER** doesn't produces any error then it is an DER format certificate.
+
+If passing the key file to the command **openssl pkey -in <filename> -inform DER** doesn't produces any error then it is an DER format key file.
+
+# PFX
 
 
+If passing the certificate file to the command **openssl pkcs12 -in <filename> -nodes** doesn't produces any error then it is an PFX format certificate.
+
+If passing the key file to the command **openssl pkcs12 -in <filename> -nodes** doesn't produces any error then it is an PFX format key file.
+
+**PFX files or container files**
+
+* They can contain Certificates chain
+* They can contain Certificate and a matching Key
+
+
+![image](https://user-images.githubusercontent.com/69865283/188478193-f25a6f22-af51-4a30-a6b4-d116000db2b2.png)
+
+![image](https://user-images.githubusercontent.com/69865283/188478380-84031b4d-5d8a-4fd7-8a0e-d6fced7c6c48.png)
 
