@@ -35,5 +35,8 @@ We could generate CSR - **Certificate Sigining Request** and SSC - **Self Signed
 ![image](https://user-images.githubusercontent.com/69865283/188352063-90337b7c-83c8-4b0c-bf02-a08a3061ffb7.png)
 
 
+## Extracting info from cert
+
+![image](https://user-images.githubusercontent.com/69865283/188468712-186c3114-9fbf-4af5-8940-d2ecef2a7cbd.png)
 
 
