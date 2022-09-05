@@ -31,3 +31,11 @@ If passing the certificate file to the command **openssl pkcs12 -in <filename> -
 
 ![image](https://user-images.githubusercontent.com/69865283/188478380-84031b4d-5d8a-4fd7-8a0e-d6fced7c6c48.png)
 
+
+***
+
+# File format conversions
+
+![image](https://user-images.githubusercontent.com/69865283/188482917-0ebbbfe2-6026-4924-ba3f-241b5fe826f0.png)
+
+
