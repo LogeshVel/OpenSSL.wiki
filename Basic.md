@@ -169,7 +169,7 @@ That is hybrid encryption.
 
 
 ***
-#### Hybrid encryption
+#### Hybrid encryption (Key exchange)
 
 **Concept of using both Asymmetric and Symmetric encryption**
 
