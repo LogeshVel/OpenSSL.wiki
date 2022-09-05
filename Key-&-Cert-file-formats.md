@@ -18,9 +18,8 @@ If passing the key file to the command **openssl pkey -in <filename> -inform DER
 # PFX
 
 
-If passing the certificate file to the command **openssl pkcs12 -in <filename> -nodes** doesn't produces any error then it is an PFX format certificate.
+If passing the certificate file to the command **openssl pkcs12 -in <filename> -nodes** doesn't produces any error then it is an PFX format certificate or certificate and key file.
 
-If passing the key file to the command **openssl pkcs12 -in <filename> -nodes** doesn't produces any error then it is an PFX format key file.
 
 **PFX files or container files**
 
