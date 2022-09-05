@@ -42,6 +42,12 @@ For certificate conversions
 
 For key files conversion just use **pkey** inplace of x509
 
+# limit
+
+We can't convert directly **DER** to **PFX** or vice versa. We can do that by first converting to **PEM**.
+
+![image](https://user-images.githubusercontent.com/69865283/188484312-0e796a5b-9440-43ff-930d-585739864f3e.png)
+
 
 
 
